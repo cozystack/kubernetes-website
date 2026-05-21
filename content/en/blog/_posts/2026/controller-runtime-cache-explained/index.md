@@ -810,13 +810,3 @@ In one breath:
 And the single sentence to remember: `r.Get` inside a reconciler does not call the API
 server. Ever. Not even the first time. Once that becomes a reflex, half the questions on
 operator code reviews answer themselves.
-
-## What is next
-
-A few topics were intentionally left out of this article:
-
-- why `managedFields` exists;
-- how Server-Side Apply works;
-- how `Patch` without an explicit `resourceVersion` behaves.
-
-Those are the topics for a follow-up post in the same series on Kubernetes internals.

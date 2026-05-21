@@ -4,7 +4,8 @@ title: "How the controller-runtime cache actually works, and why your operator d
 draft: true # will be changed to date: YYYY-MM-DD before publication
 slug: controller-runtime-cache-explained
 author: >
-  Andrei Kvapil (Ænix)
+  Andrei Kvapil (Ænix),
+  Timofei Larkin (Ænix)
 ---
 
 Kubernetes has long been the default platform for distributed workloads, and writing your own
